@@ -1,0 +1,10 @@
+{
+  "description": "A polished, single-screen portfolio website that helps designers showcase their work and personal brand without scrolling.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
